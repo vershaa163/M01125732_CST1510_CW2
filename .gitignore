@@ -8,3 +8,5 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+W09_Lab.ipynb
+W10_Lab.ipynb
