@@ -1,0 +1,169 @@
+
+/* ==============================
+   COVISCOPE - MANAGE PAGE DESIGN
+   ============================== */
+
+/* Page background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #10091F,
+        #1C102E
+    );
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Page heading */
+.manage-title {
+    color: #D8A1E9;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.manage-subtitle {
+    color: #A99AB8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Summary metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 15px;
+    padding: 22px;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: #A855F7;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+    transform: translateY(-3px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #C2AFD4;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F1E8FA;
+    font-weight: 600;
+}
+
+/* Tabs */
+[data-testid="stTabs"] [role="tablist"] {
+    background-color: #211432;
+    border-radius: 12px;
+    padding: 6px;
+    gap: 10px;
+}
+
+[data-testid="stTabs"] [role="tab"] {
+    color: #A99AB8;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+[data-testid="stTabs"] [aria-selected="true"] {
+    background-color: #392052;
+    color: #E9D5FF;
+}
+
+/* Forms */
+[data-testid="stForm"] {
+    background-color: #211432;
+    border: 1px solid #49305F;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+/* Text and number inputs */
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stNumberInput"] [data-baseweb="input"] {
+    background-color: #30203F;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+}
+
+/* Dropdown menus */
+[data-baseweb="select"] > div {
+    background-color: #30203F;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+}
+
+/* Input focus */
+[data-baseweb="input"]:focus-within {
+    border-color: #A855F7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+/* Main action buttons */
+[data-testid="stMain"] [data-testid="stButton"] button,
+[data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    min-height: 44px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+[data-testid="stMain"] [data-testid="stButton"] button:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    color: white;
+    box-shadow: 0 0 18px rgba(168, 85, 247, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Delete button */
+.st-key-delete_action button {
+    background: linear-gradient(
+        90deg,
+        #991B1B,
+        #DC2626
+    ) !important;
+    color: white !important;
+}
+
+/* Disabled buttons */
+[data-testid="stMain"] button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #D8A1E9 !important;
+}
+
+/* Footer */
+.manage-footer {
+    color: #9484A8;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Hide deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}

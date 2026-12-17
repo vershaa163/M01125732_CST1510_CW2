@@ -1,0 +1,314 @@
+
+/* Profile banner */
+
+.profile-banner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 32px;
+    background: linear-gradient(120deg, #281440, #46205C);
+    border: 1px solid #603783;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+/* Initials avatar */
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #854DFB, #D500DB);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(133, 77, 251, 0.3);
+}
+
+/* Uploaded profile picture */
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Profile information */
+
+.profile-label {
+    color: #C4A4E5;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.profile-name {
+    color: #FFFFFF;
+    font-size: 32px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.profile-username {
+    color: #D8A1E9;
+    font-size: 16px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.profile-role {
+    display: inline-block;
+    background: #49305F;
+    color: #E9D5FF;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   PROFILE PAGE - MODERN DARK THEME
+   ========================================= */
+
+/* Main background */
+
+[data-testid="stMain"] {
+    background: linear-gradient(
+        135deg,
+        #10091F 0%,
+        #1C102E 100%
+    );
+}
+
+/* Page headings */
+
+[data-testid="stMain"] h1 {
+    color: #FFFFFF;
+    font-weight: 750;
+}
+
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3 {
+    color: #D8A1E9;
+    font-weight: 600;
+}
+
+/* Profile navigation */
+
+[data-testid="stMain"] [data-testid="stSegmentedControl"] {
+    background: #211432;
+    border: 1px solid #49305F;
+    border-radius: 14px;
+    padding: 8px;
+    margin-top: 15px;
+}
+
+[data-testid="stMain"] [data-testid="stSegmentedControl"] button {
+    background: transparent;
+    color: #D8A1E9;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* Navigation hover */
+
+[data-testid="stMain"] [data-testid="stSegmentedControl"] button:hover {
+    background: #49305F;
+    color: #FFFFFF;
+}
+
+/* Selected navigation section */
+
+[data-testid="stMain"] [data-testid="stSegmentedControl"] button[aria-pressed="true"] {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: #FFFFFF;
+    border: none;
+}
+
+/* Account activity cards and containers */
+
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stMain"] [data-testid="stVerticalBlock"][style*="border"] {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 16px;
+}
+
+/* Forms */
+
+[data-testid="stMain"] [data-testid="stForm"] {
+    background: transparent;
+    border: 1px solid #49305F;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+/* Input labels */
+
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p {
+    color: #E9D5FF;
+    font-weight: 500;
+}
+
+/* Text and password inputs */
+
+[data-testid="stMain"] [data-baseweb="input"] {
+    background: #30203F;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+}
+
+[data-testid="stMain"] [data-baseweb="input"] input {
+    color: #F1E8FF;
+    background: transparent;
+}
+
+[data-testid="stMain"] input::placeholder {
+    color: #A995BD;
+}
+
+/* Input focus */
+
+[data-testid="stMain"] [data-baseweb="input"]:focus-within {
+    border-color: #A855F7;
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.25);
+}
+
+/* Password visibility button */
+
+[data-testid="stMain"] [data-baseweb="input"] button {
+    background: transparent;
+    color: #D8A1E9;
+}
+
+/* Form submission and action buttons */
+
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] button,
+[data-testid="stMain"] [data-testid="stButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    min-height: 44px;
+    transition: all 0.2s ease;
+}
+
+/* Button hover */
+
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] button:hover,
+[data-testid="stMain"] [data-testid="stButton"] button:hover {
+    filter: brightness(1.15);
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.25);
+}
+
+/* Disabled buttons */
+
+[data-testid="stMain"] button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* File uploader */
+
+[data-testid="stMain"] [data-testid="stFileUploaderDropzone"] {
+    background: #30203F;
+    border: 2px dashed #75489B;
+    border-radius: 14px;
+    padding: 24px;
+}
+
+[data-testid="stMain"] [data-testid="stFileUploaderDropzone"] button {
+    background: #49305F;
+    color: #FFFFFF;
+    border: 1px solid #75489B;
+    border-radius: 8px;
+}
+
+/* Dividers */
+
+[data-testid="stMain"] hr {
+    border-color: #49305F;
+}
+
+/* =========================================
+   DANGER ZONE
+   ========================================= */
+
+[data-testid="stMain"] .st-key-danger_zone {
+    background: linear-gradient(
+        135deg,
+        #261522,
+        #321925
+    );
+    border: 1px solid #873C50;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+[data-testid="stMain"] .st-key-danger_zone h3 {
+    color: #F87171;
+}
+
+[data-testid="stMain"] .st-key-danger_zone [data-testid="stForm"] {
+    border-color: #873C50;
+}
+
+/* Permanent deletion button */
+
+[data-testid="stMain"] .st-key-danger_zone [data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        90deg,
+        #991B1B,
+        #DC2626
+    );
+    color: #FFFFFF;
+}
+
+[data-testid="stMain"] .st-key-danger_zone [data-testid="stFormSubmitButton"] button:hover {
+    background: #B91C1C;
+    box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    .profile-banner {
+        padding: 22px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .profile-name {
+        font-size: 25px;
+    }
+
+    [data-testid="stMain"] [data-testid="stSegmentedControl"] button {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}

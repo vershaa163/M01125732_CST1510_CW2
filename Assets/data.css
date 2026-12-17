@@ -1,0 +1,131 @@
+
+/* ==============================
+   COVISCOPE - DATA PAGE DESIGN
+   ============================== */
+
+/* Page background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #10091F,
+        #1C102E
+    );
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Page title */
+.data-title {
+    color: #D8A1E9;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Page description */
+.data-subtitle {
+    color: #A99AB8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Summary metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 15px;
+    padding: 22px;
+    transition: all 0.3s ease;
+}
+
+/* Metric hover effect */
+[data-testid="stMetric"]:hover {
+    border-color: #A855F7;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+    transform: translateY(-3px);
+}
+
+/* Metric labels and values */
+[data-testid="stMetricLabel"] {
+    color: #C2AFD4;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F1E8FA;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Search input */
+[data-testid="stTextInput"] [data-baseweb="input"] {
+    background-color: #251538;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+}
+
+/* Dropdown menus */
+[data-baseweb="select"] > div {
+    background-color: #251538;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+}
+
+/* Input focus effect */
+[data-testid="stTextInput"] [data-baseweb="input"]:focus-within {
+    border-color: #A855F7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+/* Data table container */
+[data-testid="stDataFrame"] {
+    border: 1px solid #49305F;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Download CSV button */
+[data-testid="stDownloadButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    min-height: 42px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Download button hover */
+[data-testid="stDownloadButton"] button:hover {
+    color: white;
+    box-shadow: 0 0 18px rgba(168, 85, 247, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Section headings */
+h2, h3 {
+    color: #D8A1E9 !important;
+}
+
+/* Footer */
+.data-footer {
+    color: #9484A8;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Hide deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}

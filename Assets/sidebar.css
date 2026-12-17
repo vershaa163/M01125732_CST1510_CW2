@@ -1,0 +1,254 @@
+
+/* ==============================
+   COVISCOPE - SIDEBAR DESIGN
+   ============================== */
+
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        165deg,
+        #211033 0%,
+        #180C29 50%,
+        #12091F 100%
+    );
+    border-right: 1px solid #49305F;
+}
+
+/* Application branding */
+.sidebar-brand {
+    color: #B64DEB;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+/* Branding subtitle */
+.sidebar-subtitle {
+    color: #A99AB8;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* Navigation links */
+[data-testid="stSidebarNav"] a {
+    border-radius: 10px;
+    padding: 10px 12px;
+    transition: all 0.2s ease;
+}
+
+/* Navigation hover effect */
+[data-testid="stSidebarNav"] a:hover {
+    background-color: #382052;
+    color: #E8DDF5;
+}
+
+/* Currently selected page */
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background-color: #382052;
+    border-left: 3px solid #B64DEB;
+}
+
+/* Account information */
+.sidebar-account {
+    background-color: #251538;
+    border: 1px solid #39234F;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* Logout button */
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* Logout hover effect */
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover {
+    box-shadow: 0 0 15px rgba(180, 50, 255, 0.4);
+    color: white;
+}
+
+
+/* Hide default Streamlit navigation */
+[data-testid="stSidebarNav"] {
+    display: none;
+}
+
+/* Navigation section headings */
+.sidebar-section {
+    color: #9F85B9;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+/* Custom navigation links */
+[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+    color: #E9D5FF;
+    border-radius: 10px;
+    padding: 10px 12px;
+    transition: all 0.2s ease;
+}
+
+/* Navigation hover */
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover {
+    background: #382052;
+    color: white;
+}
+
+/* Active navigation page */
+[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #B52AD5
+    );
+    color: white;
+    border-radius: 10px;
+}
+
+
+/* ==============================
+   PERSONALISED ACCOUNT CARD
+   ============================== */
+
+.sidebar-account {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #30203F;
+    border: 1px solid #49305F;
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Personalised avatar */
+.sidebar-avatar {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #854DFB,
+        #D500DB
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+/* Uploaded profile picture */
+.sidebar-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Account details */
+.sidebar-user-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.sidebar-user-name {
+    color: #F5E9FF;
+    font-size: 14px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sidebar-user-role {
+    color: #C4A4E5;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* Sign out button */
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    background: transparent;
+    border: 1px solid #75489B;
+    color: #D8A1E9;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+/* Sign out hover */
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover {
+    background: #382052;
+    border-color: #B64DEB;
+    color: white;
+    box-shadow: none;
+}
+
+/* Sidebar footer */
+.sidebar-footer {
+    color: #9F85B9;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* ==============================
+   SMOOTH PAGE TRANSITIONS
+   ============================== */
+
+@keyframes coviscopePageEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animate main page content only */
+
+[data-testid="stMainBlockContainer"] {
+    animation: coviscopePageEnter 0.4s ease-out;
+}
+
+/* Smooth sidebar navigation */
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    [data-testid="stMainBlockContainer"] {
+        animation: none;
+    }
+
+    [data-testid="stSidebar"] [data-testid="stPageLink"] a {
+        transition: none;
+    }
+}

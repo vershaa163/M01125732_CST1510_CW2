@@ -1,0 +1,553 @@
+
+/* ==============================
+   COVISCOPE - HOME PAGE DESIGN
+   ============================== */
+
+/* Home background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #10091F,
+        #1C102E
+    );
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Application branding */
+.brand-name {
+    color: #B64DEB;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+}
+
+.brand-subtitle {
+    color: #A99AB8;
+    font-size: 14px;
+}
+
+/* Welcome banner */
+.welcome-banner {
+    background: linear-gradient(
+        120deg,
+        #251538,
+        #49205F
+    );
+    border: 1px solid #603783;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-label {
+    color: #C084FC;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.welcome-title {
+    color: #F1E8FA;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.welcome-description {
+    color: #D1BCE5;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Navigation cards */
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stMain"] [data-testid="stVerticalBlock"][style*="border"] {
+    background-color: #211432;
+    border: 1px solid #49305F;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Navigation card icons */
+.feature-icon {
+    display: inline-block;
+    background-color: #392052;
+    color: #C084FC;
+    font-size: 28px;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #D8A1E9 !important;
+}
+
+/* Navigation buttons */
+[data-testid="stMain"] [data-testid="stButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    min-height: 42px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+[data-testid="stMain"] [data-testid="stButton"] button:hover {
+    color: white;
+    box-shadow: 0 0 18px rgba(168, 85, 247, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Home footer */
+.home-footer {
+    color: #9484A8;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* Hide deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}
+
+/* ==============================
+   PROFESSIONAL OVERVIEW HEADER
+   ============================== */
+
+.overview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.overview-label {
+    color: #A995BD;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.overview-title {
+    color: #F5E9FF;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.overview-date {
+    color: #C4A4E5;
+    background: #211432;
+    border: 1px solid #49305F;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   PROFESSIONAL WELCOME BANNER
+   ============================== */
+
+.welcome-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(
+        115deg,
+        #30164C,
+        #55206A
+    );
+    border: 1px solid #75489B;
+    border-radius: 20px;
+    padding: 35px 40px;
+    min-height: 240px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.welcome-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.welcome-label {
+    color: #D8A1E9;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.welcome-title {
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 12px 0;
+}
+
+.welcome-description {
+    color: #E1C8F5;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.welcome-status {
+    display: inline-block;
+    color: #BBF7D0;
+    background: rgba(34, 197, 94, 0.08);
+    border: 1px solid rgba(134, 239, 172, 0.20);
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.welcome-illustration {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.welcome-illustration svg {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(
+        0 0 18px rgba(192, 132, 252, 0.25)
+    );
+}
+
+
+/* Responsive welcome banner */
+
+@media (max-width: 768px) {
+
+    .welcome-banner {
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .welcome-title {
+        font-size: 28px;
+    }
+
+    .welcome-illustration {
+        width: 120px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .welcome-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-illustration {
+        display: none;
+    }
+
+    .overview-title {
+        font-size: 28px;
+    }
+}
+
+/* Globe illustration image */
+.welcome-illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(
+        0 0 18px rgba(192, 132, 252, 0.25)
+    );
+}
+
+/* ==============================
+   GLOBAL HEALTH SNAPSHOT
+   ============================== */
+
+.snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 12px;
+}
+
+.snapshot-card {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 16px;
+    padding: 22px;
+    transition: all 0.3s ease;
+}
+
+.snapshot-card:hover {
+    border-color: #A855F7;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.12);
+}
+
+.snapshot-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: #392052;
+    border: 1px solid #603783;
+    border-radius: 12px;
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.snapshot-label {
+    color: #C4A4E5;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.snapshot-value {
+    color: #F5E9FF;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 6px 0;
+}
+
+.snapshot-description {
+    color: #A995BD;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Responsive statistics cards */
+
+@media (max-width: 768px) {
+    .snapshot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .snapshot-value {
+        font-size: 28px;
+    }
+}
+
+/* ==============================
+   PROFESSIONAL WORKSPACE CARDS
+   ============================== */
+
+.st-key-workspace_data,
+.st-key-workspace_dashboard,
+.st-key-workspace_manage,
+.st-key-workspace_ai {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F !important;
+    border-radius: 16px !important;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Card hover */
+
+.st-key-workspace_data:hover,
+.st-key-workspace_dashboard:hover,
+.st-key-workspace_manage:hover,
+.st-key-workspace_ai:hover {
+    border-color: #A855F7 !important;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.12);
+}
+
+/* Card header */
+
+.workspace-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+/* Card icons */
+
+.workspace-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+}
+
+.workspace-icon span {
+    font-size: 26px;
+}
+
+.data-icon {
+    background: #392052;
+    color: #C084FC;
+}
+
+.dashboard-icon {
+    background: #29254F;
+    color: #A5B4FC;
+}
+
+.manage-icon {
+    background: #48234D;
+    color: #F0ABFC;
+}
+
+.ai-icon {
+    background: #382052;
+    color: #D8B4FE;
+}
+
+/* Top-right arrow */
+
+.workspace-arrow {
+    color: #A995BD;
+    font-size: 22px;
+}
+
+/* Card titles */
+
+.workspace-card-title {
+    color: #F5E9FF;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Card descriptions */
+
+.workspace-card-description {
+    color: #B8A5CC;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+/* Workspace navigation links */
+
+[data-testid="stMain"] [data-testid="stPageLink"] a {
+    color: #D8A1E9 !important;
+    background: transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMain"] [data-testid="stPageLink"] a:hover {
+    background: #392052;
+    color: #FFFFFF !important;
+}
+
+/* Workspace SVG icons */
+.workspace-icon img {
+    display: block;
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+/* ==============================
+   PERSONAL ACCOUNT SHORTCUT
+   ============================== */
+
+.st-key-home_account {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F !important;
+    border-radius: 16px !important;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.st-key-home_account:hover {
+    border-color: #A855F7 !important;
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.12);
+}
+
+.account-shortcut {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 8px;
+}
+
+.account-shortcut-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    background: #392052;
+    border: 1px solid #603783;
+    border-radius: 14px;
+}
+
+.account-shortcut-icon img {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+.account-shortcut-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.account-shortcut-title {
+    color: #F5E9FF;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.account-shortcut-description {
+    color: #B8A5CC;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 500px) {
+    .account-shortcut {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .account-shortcut-title {
+        font-size: 17px;
+    }
+}

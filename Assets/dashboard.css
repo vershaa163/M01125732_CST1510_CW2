@@ -1,0 +1,92 @@
+
+/* ==============================
+   COVISCOPE - DASHBOARD DESIGN
+   ============================== */
+
+/* Dashboard background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #10091F,
+        #1C102E
+    );
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Dashboard title */
+.dashboard-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #D8A1E9;
+    margin-bottom: 5px;
+}
+
+/* Dashboard subtitle */
+.dashboard-subtitle {
+    color: #A99AB8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Metric card hover */
+[data-testid="stMetric"]:hover {
+    border-color: #A855F7;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+    transform: translateY(-3px);
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #C2AFD4;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: #F1E8FA;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Chart containers */
+[data-testid="stVegaLiteChart"],
+[data-testid="stPlotlyChart"] {
+    background-color: #211432;
+    border: 1px solid #39234F;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #D8A1E9 !important;
+}
+
+/* Filter inputs */
+[data-baseweb="select"] > div {
+    background-color: #251538;
+    border-color: #49305F;
+    border-radius: 10px;
+}
+
+/* Hide deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}

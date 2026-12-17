@@ -1,0 +1,235 @@
+
+/* ==============================
+   COVISCOPE - LOGIN PAGE DESIGN
+   ============================== */
+
+/* Geometric purple background */
+.stApp {
+    background:
+        linear-gradient(
+            135deg,
+            transparent 15%,
+            rgba(100, 25, 150, 0.22) 15%,
+            rgba(100, 25, 150, 0.22) 30%,
+            transparent 30%,
+            transparent 65%,
+            rgba(100, 25, 150, 0.18) 65%,
+            rgba(100, 25, 150, 0.18) 80%,
+            transparent 80%
+        ),
+        radial-gradient(
+            ellipse at center,
+            #35104F 0%,
+            #190D30 55%,
+            #10091F 100%
+        );
+
+    background-attachment: fixed;
+}
+
+/* Hide sidebar on login page */
+[data-testid="stSidebar"],
+[data-testid="stSidebarCollapsedControl"] {
+    display: none;
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Application branding */
+.brand-name {
+    color: #B64DEB;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+/* Login heading */
+.login-heading {
+    color: #D8A1E9;
+    font-size: 30px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Login subtitle */
+.login-subtitle {
+    color: #A99AB8;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Login card */
+[data-testid="stForm"] {
+    background-color: #10091F;
+    border: 1px solid rgba(170, 80, 220, 0.15);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 0 45px rgba(150, 30, 210, 0.20);
+}
+
+/* Rounded input fields */
+[data-testid="stTextInput"] [data-baseweb="input"] {
+    background-color: #292238;
+    border: 1px solid transparent;
+    border-radius: 30px;
+}
+
+/* Input text */
+[data-testid="stTextInput"] input {
+    color: #F1E8FA;
+    background-color: transparent;
+}
+
+/* Input placeholders */
+[data-testid="stTextInput"] input::placeholder {
+    color: #9484A8;
+}
+
+/* Input focus */
+[data-testid="stTextInput"] [data-baseweb="input"]:focus-within {
+    border-color: #A855F7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.25);
+}
+
+/* Gradient login and register buttons */
+[data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border: none;
+    border-radius: 30px;
+    min-height: 45px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+[data-testid="stFormSubmitButton"] button:hover {
+    color: white;
+    box-shadow: 0 0 20px rgba(180, 50, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Login and register tabs */
+[data-baseweb="tab-list"] {
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Footer */
+.login-footer {
+    text-align: center;
+    color: #9484A8;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+
+/* Centre and resize the login area */
+[data-testid="stMainBlockContainer"] {
+    max-width: 460px;
+    margin: auto;
+    padding-top: 8vh;
+    padding-bottom: 30px;
+}
+
+/* Compact login card */
+[data-testid="stForm"] {
+    padding: 35px;
+    border-radius: 16px;
+}
+
+/* Rounded input fields */
+[data-testid="stTextInput"] div[data-baseweb="input"],
+[data-testid="stTextInput"] div[data-baseweb="base-input"] {
+    background-color: #292238 !important;
+    border-radius: 30px !important;
+    border: none !important;
+}
+
+/* Input field height */
+[data-testid="stTextInput"] input {
+    min-height: 42px;
+    padding-left: 16px;
+    border-radius: 30px !important;
+}
+
+/* Centre the gradient button */
+[data-testid="stFormSubmitButton"] {
+    display: flex;
+    justify-content: center;
+}
+
+[data-testid="stFormSubmitButton"] button {
+    width: 80% !important;
+    margin-top: 15px;
+}
+
+/* Centre login and register tabs */
+[data-testid="stTabs"] [role="tablist"] {
+    justify-content: center;
+}
+
+/* Hide the Deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}
+
+
+/* CoviScope branding */
+.brand-name {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600;
+    color: #B64DEB;
+    letter-spacing: -1.5px;
+}
+
+.brand-subtitle {
+    text-align: center;
+    color: #A99AB8;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Welcome heading */
+.login-heading {
+    text-align: center;
+    font-size: 26px;
+    color: #D8A1E9;
+    margin-bottom: 5px;
+}
+
+/* Improve card positioning */
+[data-testid="stMainBlockContainer"] {
+    max-width: 440px;
+    padding: 10vh 20px 30px 20px;
+    margin: 0 auto;
+}
+
+/* Reduce unnecessary spacing */
+[data-testid="stMainBlockContainer"] 
+[data-testid="stVerticalBlock"] {
+    gap: 12px;
+}
+
+/* Rounded input containers */
+[data-testid="stTextInput"] 
+[data-testid="stWidgetLabel"] + div {
+    background: #292238 !important;
+    border-radius: 30px !important;
+    overflow: hidden;
+    border: 1px solid #49345C !important;
+}
+
+[data-testid="stTextInput"] input {
+    background: transparent !important;
+}

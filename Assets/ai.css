@@ -1,0 +1,203 @@
+
+/* ==============================
+   COVISCOPE - AI ASSISTANT DESIGN
+   ============================== */
+
+/* Page background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #10091F,
+        #1C102E
+    );
+}
+
+/* Transparent header */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Page heading */
+.ai-title {
+    color: #D8A1E9;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Page subtitle */
+.ai-subtitle {
+    color: #A99AB8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Summary metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #211432,
+        #2C1942
+    );
+    border: 1px solid #49305F;
+    border-radius: 15px;
+    padding: 22px;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: #A855F7;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+    transform: translateY(-3px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #C2AFD4;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F1E8FA;
+    font-weight: 600;
+}
+
+/* Welcome banner */
+.ai-welcome {
+    background: linear-gradient(
+        120deg,
+        #251538,
+        #392052
+    );
+    border: 1px solid #603783;
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.ai-welcome-title {
+    color: #E9D5FF;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.ai-welcome-description {
+    color: #D1BCE5;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Suggested question buttons */
+[data-testid="stMain"] [data-testid="stButton"] button {
+    background-color: #211432;
+    border: 1px solid #49305F;
+    color: #E9D5FF;
+    border-radius: 12px;
+    min-height: 65px;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMain"] [data-testid="stButton"] button:hover {
+    background-color: #392052;
+    border-color: #A855F7;
+    color: white;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.2);
+    transform: translateY(-2px);
+}
+
+/* General chat message styling */
+[data-testid="stChatMessage"] {
+    background-color: #211432;
+    border: 1px solid #49305F;
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+/* User message */
+[data-testid="stChatMessage"]:has(
+    [data-testid="stChatMessageAvatarUser"]
+) {
+    background-color: #392052;
+    border-color: #603783;
+}
+
+/* User avatar */
+[data-testid="stChatMessageAvatarUser"] {
+    background-color: #854DFB;
+    color: white;
+    border-radius: 10px;
+}
+
+/* AI avatar */
+[data-testid="stChatMessageAvatarAssistant"] {
+    background-color: #49205F;
+    color: #E9D5FF;
+    border-radius: 10px;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    background-color: #251538;
+    border: 1px solid #603783;
+    border-radius: 14px;
+}
+
+[data-testid="stChatInput"] textarea {
+    color: #F1E8FA;
+    background-color: transparent;
+}
+
+/* Chat input focus */
+[data-testid="stChatInput"]:focus-within {
+    border-color: #A855F7;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.25);
+}
+
+/* Send button */
+[data-testid="stChatInput"] button {
+    background: linear-gradient(
+        90deg,
+        #854DFB,
+        #D500DB
+    );
+    color: white;
+    border-radius: 10px;
+}
+
+/* Bottom chat area */
+[data-testid="stBottomBlockContainer"] {
+    background-color: #1C102E;
+}
+
+/* Clear conversation button */
+.st-key-clear_chat button {
+    background-color: transparent !important;
+    border: 1px solid #603783 !important;
+    color: #C2AFD4 !important;
+    min-height: 40px !important;
+}
+
+.st-key-clear_chat button:hover {
+    border-color: #DC2626 !important;
+    color: #FCA5A5 !important;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #D8A1E9 !important;
+}
+
+/* AI disclaimer */
+.ai-footer {
+    color: #9484A8;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Hide deploy button */
+[data-testid="stAppDeployButton"] {
+    display: none;
+}
