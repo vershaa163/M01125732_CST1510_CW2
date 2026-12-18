@@ -5,6 +5,7 @@ from pathlib import Path
 import base64
 from html import escape
 from datetime import datetime, timezone, timedelta
+from load_data import initialize_database
 from app_model.db import connect_database
 from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out, show_sidebar,  validate_session
@@ -16,11 +17,30 @@ st.set_page_config(
     layout="wide"
 )
 
+# ==============================
+# DATABASE INITIALISATION
+# ==============================
+
+@st.cache_resource
+def setup_database():
+    return initialize_database()
+
+
+try:
+    setup_database()
+
+except Exception:
+    st.error(
+        "Unable to initialise the CoviScope database. "
+        "Please contact the application administrator."
+    )
+    st.stop()
+
 init_session()
 
 def load_login_css():
     """Load the custom login page design."""
-    css_path = Path(__file__).parent / "assets" / "login.css"
+    css_path = Path(__file__).parent / "Assets" / "login.css"
 
     with open(css_path, encoding="utf-8") as file:
         st.markdown(
@@ -30,7 +50,7 @@ def load_login_css():
 
 def load_home_css():
     """Load the custom home page design."""
-    css_path = Path(__file__).parent / "assets" / "home.css"
+    css_path = Path(__file__).parent / "Assets" / "home.css"
 
     with open(css_path, encoding="utf-8") as file:
         st.markdown(
@@ -102,7 +122,7 @@ if st.session_state["logged_in"]:
 
     safe_username = escape(st.session_state["username"])
 
-    globe_path = Path(__file__).parent / "assets" / "globe.svg"
+    globe_path = Path(__file__).parent / "Assets" / "globe.svg"
 
     globe_encoded = base64.b64encode(
         globe_path.read_bytes()

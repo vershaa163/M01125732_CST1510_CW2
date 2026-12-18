@@ -30,7 +30,7 @@ def load_profile_css():
 
     css_path = (
         Path(__file__).resolve().parent.parent
-        / "assets"
+        / "Assets"
         / "profile.css"
     )
 

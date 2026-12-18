@@ -17,7 +17,7 @@ st.set_page_config(
 require_login()
 
 # Load AI Assistant CSS
-css_path = Path(__file__).resolve().parent.parent / "assets" / "ai.css"
+css_path = Path(__file__).resolve().parent.parent / "Assets" / "ai.css"
 
 with open(css_path, encoding="utf-8") as file:
     st.markdown(

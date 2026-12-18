@@ -20,7 +20,7 @@ st.set_page_config(
 require_login()
 
 # Load Data page CSS
-css_path = Path(__file__).resolve().parent.parent / "assets" / "data.css"
+css_path = Path(__file__).resolve().parent.parent / "Assets" / "data.css"
 
 with open(css_path, encoding="utf-8") as file:
     st.markdown(

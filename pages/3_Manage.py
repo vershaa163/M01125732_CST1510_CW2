@@ -23,7 +23,7 @@ st.set_page_config(
 require_login()
 
 # Load Manage page CSS
-css_path = Path(__file__).resolve().parent.parent / "assets" / "manage.css"
+css_path = Path(__file__).resolve().parent.parent / "Assets" / "manage.css"
 
 with open(css_path, encoding="utf-8") as file:
     st.markdown(
