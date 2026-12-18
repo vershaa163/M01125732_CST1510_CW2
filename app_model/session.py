@@ -40,7 +40,7 @@ def log_out():
 
 def load_sidebar_css():
     """Load the custom sidebar stylesheet."""
-    css_path = Path(__file__).resolve().parent.parent / "assets" / "sidebar.css"
+    css_path = Path(__file__).resolve().parent.parent / "Assets" / "sidebar.css"
 
     with open(css_path, encoding="utf-8") as file:
         st.markdown(

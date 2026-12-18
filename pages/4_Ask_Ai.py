@@ -127,9 +127,10 @@ if not st.session_state["chat"]:
             </div>
             <div class="ai-welcome-description">
                 Explore your COVID-19 dataset through
-                natural language. Ask questions, discover
-                statistics and gain meaningful insights
-                with the help of artificial intelligence.
+                natural language. Compare countries,
+                discover statistics, analyse relationships
+                and gain meaningful insights directly
+                from your stored data.
             </div>
         </div>
         """,
@@ -143,43 +144,42 @@ if not st.session_state["chat"]:
     with left:
 
         if st.button(
-            "📊 How many records are in the dataset?",
+            "🌍 Which continent has the highest total cases?",
             use_container_width=True,
             key="suggestion_1"
         ):
             suggested_question = (
-                "How many records are in the dataset?"
+                "Which continent has the highest total cases?"
             )
 
         if st.button(
-            "📈 What is the average number of cases?",
+            "📊 Which five countries have the highest cases?",
             use_container_width=True,
             key="suggestion_2"
         ):
             suggested_question = (
-                "What is the average number of cases?"
+                "Which five countries have the highest cases?"
             )
 
     with right:
 
         if st.button(
-            "🌍 Which continents are represented?",
+            "🔍 Compare Mauritius and Seychelles.",
             use_container_width=True,
             key="suggestion_3"
         ):
             suggested_question = (
-                "Which continents are represented?"
+                "Compare Mauritius and Seychelles."
             )
 
         if st.button(
-            "📋 Summarise the COVID-19 dataset.",
+            "📈 What percentage of global cases comes from Africa?",
             use_container_width=True,
             key="suggestion_4"
         ):
             suggested_question = (
-                "Summarise the COVID-19 dataset."
+                "What percentage of global cases comes from Africa?"
             )
-
 # ==============================
 # CONVERSATION CONTROLS
 # ==============================
@@ -276,9 +276,12 @@ if question and question.strip():
 st.markdown(
     """
     <div class="ai-footer">
-        CoviScope AI | AI-generated responses may contain
-        inaccuracies. Always verify important information
-        against the original dataset.
+        CoviScope AI | Responses are based on the stored
+        COVID-19 dataset. Results are calculated directly
+        from dataset records, but AI interpretations may
+        occasionally be inaccurate. Always verify important
+        information against the original dataset.
+        No live external data or medical advice is provided.
     </div>
     """,
     unsafe_allow_html=True
