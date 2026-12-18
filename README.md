@@ -44,6 +44,7 @@ CoviScope makes country-level COVID-19 statistics easier to explore through inte
 | Image processing | Pillow |
 | AI | Groq API via the OpenAI Python SDK; validated pandas queries |
 | Version control and hosting | Git, GitHub, Streamlit Community Cloud |
+|Design|Canva|
 
 ## Getting Started
 
@@ -171,7 +172,7 @@ The dataset is a stored snapshot, not a live feed or historical time series. AI 
 
 ## Author
 
-**[Full name]** · [Student ID] · [GitHub](https://github.com/vershaa163)
+Ouvarshi varsha Chuttur · M01125732 · [GitHub](https://github.com/vershaa163)
 
 Built for **CST1510 CW2**, Middlesex University.
 
